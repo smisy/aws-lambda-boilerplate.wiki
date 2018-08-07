@@ -1,0 +1,1 @@
+The system should send reset password link to user email/phone if user request to reset the password. Once the user clicks on the link, they are able to change the password.
