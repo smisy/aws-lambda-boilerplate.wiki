@@ -1,0 +1,1 @@
+Login function allows a user to generate a token with a valid username and password. The user may use the token to access resources that are restricted.
