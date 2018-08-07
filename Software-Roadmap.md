@@ -4,7 +4,17 @@
 
 1. Authentication / Authorization
     * Register
-    * Login 
+    * Login
+    * Forgot password
+    * Change password 
+    * Authorization
+1. User Profile
+    * Change avatar
+    * Update profile
+    * Get profile 
 1. User Management
-1. Article
+    * get user by id
+    * update user by id
+    * list of users
+    * delete user
 
