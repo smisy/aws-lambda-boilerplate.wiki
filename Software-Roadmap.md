@@ -1,6 +1,6 @@
 # Software Roadmap
 
-## Release Dec-2018
+## Release **1.0.0** Dec-2018
 
 1. Authentication / Authorization
     * [Register](https://github.com/ttruongatl/aws-lambda-boilerplate/wiki/Register)
