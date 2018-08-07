@@ -3,9 +3,9 @@
 ## Release Dec-2018
 
 1. Authentication / Authorization
-    * Register
-    * Login
-    * Forgot password
+    * [Register](https://github.com/ttruongatl/aws-lambda-boilerplate/wiki/Register)
+    * [Login](https://github.com/ttruongatl/aws-lambda-boilerplate/wiki/Login)
+    * [Forgot Password](https://github.com/ttruongatl/aws-lambda-boilerplate/wiki/Forgot-password)
     * Change password 
     * Authorization
 1. User Profile
